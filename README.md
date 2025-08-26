@@ -4,10 +4,13 @@ A comprehensive system that combines data ingestion, vector embeddings, knowledg
 
 ## 🏗️ Project Phases
 
-### Phase 1 - Data Ingestion ✅ (Current)
-- Extract data from multiple sources (PDF, CSV, SQL DB)
-- Clean and standardize data into unified format
-- Store metadata for tracking
+### Phase 1 - Data Ingestion ✅ COMPLETED
+- **PDF Extractor**: Handles PDF files with metadata extraction and text chunking
+- **CSV Extractor**: Processes CSV files with pandas, extracting schema and data  
+- **SQL Extractor**: Connects to databases (SQLite, PostgreSQL) and extracts schema + sample data
+- **Unified Processing Pipeline**: Orchestrator that coordinates all extractors
+- **CLI Interface**: Command-line tools for easy data processing
+- **Sample Data**: Test files and database for validation
 
 ### Phase 2 - Text Embeddings + Storage (Next)
 - Generate embeddings using Sentence-Transformers
@@ -53,16 +56,22 @@ cp .env.example .env
 # Edit .env with your configuration
 ```
 
-### Quick Start - Phase 1
+### Quick Start - Phase 1 (COMPLETED)
 ```bash
-# Run data ingestion pipeline
-python src/data_ingestion/main.py --source pdf --input-dir data/raw/pdfs --output-dir data/processed
+# Test the data ingestion system
+python test_data_ingestion.py
 
-# Process CSV files
-python src/data_ingestion/main.py --source csv --input-dir data/raw/csv --output-dir data/processed
+# Use the CLI for processing files
+python -m src.data_ingestion.cli process-file data/sample_data/sample.csv
 
-# Process SQL database
-python src/data_ingestion/main.py --source sql --db-url sqlite:///data/raw/sample.db --output-dir data/processed
+# Process entire directory
+python -m src.data_ingestion.cli process-directory data/sample_data/
+
+# List supported file types
+python -m src.data_ingestion.cli list-supported
+
+# Generate processing report
+python -m src.data_ingestion.cli generate-report data/sample_data/ --output-file my_report.json
 ```
 
 ## 📁 Project Structure
