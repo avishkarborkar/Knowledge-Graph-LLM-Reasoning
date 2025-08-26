@@ -1,0 +1,39 @@
+{
+  "processing_summary": {
+    "total_documents": 2,
+    "source_types": {
+      "csv": 1,
+      "sql_database": 1
+    },
+    "total_chunks": 7,
+    "total_content_length": 5785,
+    "processing_timestamp": "2025-08-26T13:49:47.062761",
+    "documents": [
+      {
+        "id": "8bdc16a378bcc796",
+        "title": "sample.csv",
+        "source": "data/sample_data/sample.csv",
+        "source_type": "csv",
+        "chunks": 3,
+        "content_length": 2130,
+        "processing_timestamp": "2025-08-26T13:49:47.061907"
+      },
+      {
+        "id": "c10ed9966d96e357",
+        "title": "Database: data/sample_data/sample.db",
+        "source": "data/sample_data/sample.db",
+        "source_type": "sql_database",
+        "chunks": 4,
+        "content_length": 3655,
+        "processing_timestamp": "2025-08-26T13:49:47.062491"
+      }
+    ]
+  },
+  "validation_results": {
+    "total_documents": 2,
+    "valid_documents": 2,
+    "invalid_documents": 0,
+    "validation_errors": []
+  },
+  "export_timestamp": "2025-08-26T13:49:47.062771"
+}

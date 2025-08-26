@@ -1,0 +1,11 @@
+id,name,department,salary,hire_date,location
+1,John Smith,Engineering,75000,2020-01-15,New York
+2,Sarah Johnson,Marketing,65000,2019-03-22,Los Angeles
+3,Michael Brown,Sales,70000,2021-06-10,Chicago
+4,Emily Davis,Engineering,80000,2018-11-05,San Francisco
+5,David Wilson,Marketing,60000,2022-02-14,Boston
+6,Lisa Anderson,Sales,72000,2020-09-18,Seattle
+7,Robert Taylor,Engineering,85000,2017-12-03,Austin
+8,Jennifer Martinez,Marketing,68000,2021-04-25,Denver
+9,Christopher Lee,Sales,75000,2019-08-12,Miami
+10,Amanda Garcia,Engineering,90000,2016-05-30,Portland

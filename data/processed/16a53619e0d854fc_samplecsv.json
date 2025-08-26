@@ -1,0 +1,50 @@
+{
+  "id": "16a53619e0d854fc",
+  "source": "data/sample_data/sample.csv",
+  "title": "sample.csv",
+  "author": null,
+  "created_date": "2025-08-26T13:35:37.989441",
+  "content": "=== COLUMN INFORMATION ===\nNumber of columns: 6\nNumber of rows: 10\n\n=== COLUMNS ===\n1. id (int64) - 10 non-null values\n2. name (object) - 10 non-null values\n3. department (object) - 10 non-null values\n4. salary (int64) - 10 non-null values\n5. hire_date (object) - 10 non-null values\n6. location (object) - 10 non-null values\n\n=== SAMPLE DATA ===\n id              name  department  salary  hire_date      location\n  1        John Smith Engineering   75000 2020-01-15      New York\n  2     Sarah Johnson   Marketing   65000 2019-03-22   Los Angeles\n  3     Michael Brown       Sales   70000 2021-06-10       Chicago\n  4       Emily Davis Engineering   80000 2018-11-05 San Francisco\n  5      David Wilson   Marketing   60000 2022-02-14        Boston\n  6     Lisa Anderson       Sales   72000 2020-09-18       Seattle\n  7     Robert Taylor Engineering   85000 2017-12-03        Austin\n  8 Jennifer Martinez   Marketing   68000 2021-04-25        Denver\n  9   Christopher Lee       Sales   75000 2019-08-12         Miami\n 10     Amanda Garcia Engineering   90000 2016-05-30      Portland\n\n=== DATA SUMMARY ===\n             id        salary\ncount  10.00000     10.000000\nmean    5.50000  74000.000000\nstd     3.02765   9116.529554\nmin     1.00000  60000.000000\n25%     3.25000  68500.000000\n50%     5.50000  73500.000000\n75%     7.75000  78750.000000\nmax    10.00000  90000.000000\n\n=== FULL DATA ===\n id              name  department  salary  hire_date      location\n  1        John Smith Engineering   75000 2020-01-15      New York\n  2     Sarah Johnson   Marketing   65000 2019-03-22   Los Angeles\n  3     Michael Brown       Sales   70000 2021-06-10       Chicago\n  4       Emily Davis Engineering   80000 2018-11-05 San Francisco\n  5      David Wilson   Marketing   60000 2022-02-14        Boston\n  6     Lisa Anderson       Sales   72000 2020-09-18       Seattle\n  7     Robert Taylor Engineering   85000 2017-12-03        Austin\n  8 Jennifer Martinez   Marketing   68000 2021-04-25        Denver\n  9   Christopher Lee       Sales   75000 2019-08-12         Miami\n 10     Amanda Garcia Engineering   90000 2016-05-30      Portland",
+  "metadata": {
+    "title": "sample.csv",
+    "author": null,
+    "created_date": "2025-08-26T13:35:37.989441",
+    "modified_date": "2025-08-26T13:35:37.989441",
+    "language": "en",
+    "file_size": 559,
+    "page_count": null,
+    "source_type": "csv",
+    "tags": [
+      "csv",
+      "data",
+      "tabular"
+    ]
+  },
+  "chunks": [
+    {
+      "chunk_id": "chunk_1",
+      "text": "=== COLUMN INFORMATION ===\nNumber of columns: 6\nNumber of rows: 10\n\n=== COLUMNS ===\n1. id (int64) - 10 non-null values\n2. name (object) - 10 non-null values\n3. department (object) - 10 non-null values\n4. salary (int64) - 10 non-null values\n5. hire_date (object) - 10 non-null values\n6. location (object) - 10 non-null values\n\n=== SAMPLE DATA ===\n id              name  department  salary  hire_date      location\n  1        John Smith Engineering   75000 2020-01-15      New York\n  2     Sarah Johnson   Marketing   65000 2019-03-22   Los Angeles\n  3     Michael Brown       Sales   70000 2021-06-10       Chicago\n  4       Emily Davis Engineering   80000 2018-11-05 San Francisco\n  5      David Wilson   Marketing   60000 2022-02-14        Boston\n  6     Lisa Anderson       Sales   72000 2020-09-18       Seattle\n  7     Robert Taylor Engineering   85000 2017-12-03        Austin\n  8 Jennifer Martinez   Marketing   68000 2021-04-25        Denver\n  9   Christopher Lee       Sales   75000 2019-08-1",
+      "start_char": 0,
+      "end_char": 1000,
+      "metadata": null
+    },
+    {
+      "chunk_id": "chunk_2",
+      "text": "nez   Marketing   68000 2021-04-25        Denver\n  9   Christopher Lee       Sales   75000 2019-08-12         Miami\n 10     Amanda Garcia Engineering   90000 2016-05-30      Portland\n\n=== DATA SUMMARY ===\n             id        salary\ncount  10.00000     10.000000\nmean    5.50000  74000.000000\nstd     3.02765   9116.529554\nmin     1.00000  60000.000000\n25%     3.25000  68500.000000\n50%     5.50000  73500.000000\n75%     7.75000  78750.000000\nmax    10.00000  90000.000000\n\n=== FULL DATA ===\n id              name  department  salary  hire_date      location\n  1        John Smith Engineering   75000 2020-01-15      New York\n  2     Sarah Johnson   Marketing   65000 2019-03-22   Los Angeles\n  3     Michael Brown       Sales   70000 2021-06-10       Chicago\n  4       Emily Davis Engineering   80000 2018-11-05 San Francisco\n  5      David Wilson   Marketing   60000 2022-02-14        Boston\n  6     Lisa Anderson       Sales   72000 2020-09-18       Seattle\n  7     Robert Taylor Engineering   8",
+      "start_char": 900,
+      "end_char": 1900,
+      "metadata": null
+    },
+    {
+      "chunk_id": "chunk_3",
+      "text": "    Lisa Anderson       Sales   72000 2020-09-18       Seattle\n  7     Robert Taylor Engineering   85000 2017-12-03        Austin\n  8 Jennifer Martinez   Marketing   68000 2021-04-25        Denver\n  9   Christopher Lee       Sales   75000 2019-08-12         Miami\n 10     Amanda Garcia Engineering   90000 2016-05-30      Portland",
+      "start_char": 1800,
+      "end_char": 2130,
+      "metadata": null
+    }
+  ],
+  "processing_timestamp": "2025-08-26T13:48:50.498461",
+  "raw_metadata": {
+    "title": "sample.csv",
+    "file_size": 559,
+    "created_date": 

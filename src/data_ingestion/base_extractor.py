@@ -102,6 +102,17 @@ class BaseExtractor(ABC):
         os.makedirs(output_dir, exist_ok=True)
         
         # Convert datetime objects to ISO strings for JSON serialization
+        def convert_datetime(obj):
+            """Recursively convert datetime objects to ISO strings."""
+            if isinstance(obj, datetime):
+                return obj.isoformat()
+            elif isinstance(obj, dict):
+                return {key: convert_datetime(value) for key, value in obj.items()}
+            elif isinstance(obj, list):
+                return [convert_datetime(item) for item in obj]
+            else:
+                return obj
+        
         doc_dict = {
             "id": doc.id,
             "source": doc.source,
@@ -131,7 +142,7 @@ class BaseExtractor(ABC):
                 for chunk in doc.chunks
             ],
             "processing_timestamp": doc.processing_timestamp.isoformat(),
-            "raw_metadata": doc.raw_metadata
+            "raw_metadata": convert_datetime(doc.raw_metadata)
         }
         
         # Create filename

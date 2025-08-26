@@ -1,0 +1,68 @@
+2025-08-26 13:48:50,493 - data_ingestion.orchestrator - INFO - Processing source: data/sample_data/sample.csv
+2025-08-26 13:48:50,493 - data_ingestion.csv_extractor - INFO - Processing CSV: data/sample_data/sample.csv
+2025-08-26 13:48:50,494 - data_ingestion.csv_extractor - INFO - Successfully read CSV with encoding: utf-8
+2025-08-26 13:48:50,498 - data_ingestion.csv_extractor - INFO - Successfully processed CSV: data/sample_data/sample.csv -> 3 chunks
+2025-08-26 13:48:50,498 - data_ingestion.orchestrator - ERROR - Error processing data/sample_data/sample.csv: Object of type datetime is not JSON serializable
+2025-08-26 13:48:50,498 - data_ingestion.orchestrator - INFO - Processing source: data/sample_data/sample.db
+2025-08-26 13:48:50,498 - data_ingestion.sql_extractor - INFO - Processing SQL database: data/sample_data/sample.db
+2025-08-26 13:48:50,498 - data_ingestion.sql_extractor - INFO - Connected to sqlite database
+2025-08-26 13:48:50,499 - data_ingestion.sql_extractor - INFO - Successfully processed SQL database: data/sample_data/sample.db -> 4 chunks
+2025-08-26 13:48:50,499 - data_ingestion.orchestrator - ERROR - Error processing data/sample_data/sample.db: Object of type datetime is not JSON serializable
+2025-08-26 13:48:50,499 - data_ingestion.orchestrator - INFO - Processing directory: data/sample_data
+2025-08-26 13:48:50,499 - data_ingestion.orchestrator - INFO - Processing source: data/sample_data/sample.csv
+2025-08-26 13:48:50,499 - data_ingestion.csv_extractor - INFO - Processing CSV: data/sample_data/sample.csv
+2025-08-26 13:48:50,499 - data_ingestion.csv_extractor - INFO - Successfully read CSV with encoding: utf-8
+2025-08-26 13:48:50,502 - data_ingestion.csv_extractor - INFO - Successfully processed CSV: data/sample_data/sample.csv -> 3 chunks
+2025-08-26 13:48:50,502 - data_ingestion.orchestrator - ERROR - Error processing data/sample_data/sample.csv: Object of type datetime is not JSON serializable
+2025-08-26 13:48:50,502 - data_ingestion.orchestrator - INFO - Processing source: data/sample_data/sample.db
+2025-08-26 13:48:50,502 - data_ingestion.sql_extractor - INFO - Processing SQL database: data/sample_data/sample.db
+2025-08-26 13:48:50,502 - data_ingestion.sql_extractor - INFO - Connected to sqlite database
+2025-08-26 13:48:50,503 - data_ingestion.sql_extractor - INFO - Successfully processed SQL database: data/sample_data/sample.db -> 4 chunks
+2025-08-26 13:48:50,503 - data_ingestion.orchestrator - ERROR - Error processing data/sample_data/sample.db: Object of type datetime is not JSON serializable
+2025-08-26 13:48:50,503 - data_ingestion.orchestrator - INFO - Processed 0 documents from directory
+2025-08-26 13:49:33,133 - data_ingestion.orchestrator - INFO - Processing source: data/sample_data/sample.csv
+2025-08-26 13:49:33,133 - data_ingestion.csv_extractor - INFO - Processing CSV: data/sample_data/sample.csv
+2025-08-26 13:49:33,134 - data_ingestion.csv_extractor - INFO - Successfully read CSV with encoding: utf-8
+2025-08-26 13:49:33,138 - data_ingestion.csv_extractor - INFO - Successfully processed CSV: data/sample_data/sample.csv -> 3 chunks
+2025-08-26 13:49:33,138 - data_ingestion.orchestrator - ERROR - Error processing data/sample_data/sample.csv: Object of type Int64DType is not JSON serializable
+2025-08-26 13:49:33,138 - data_ingestion.orchestrator - INFO - Processing source: data/sample_data/sample.db
+2025-08-26 13:49:33,138 - data_ingestion.sql_extractor - INFO - Processing SQL database: data/sample_data/sample.db
+2025-08-26 13:49:33,138 - data_ingestion.sql_extractor - INFO - Connected to sqlite database
+2025-08-26 13:49:33,138 - data_ingestion.sql_extractor - INFO - Successfully processed SQL database: data/sample_data/sample.db -> 4 chunks
+2025-08-26 13:49:33,139 - data_ingestion.orchestrator - INFO - Saved processed document to: data/processed/61b168d31587a55b_Database_datasample_datasampledb.json
+2025-08-26 13:49:33,139 - data_ingestion.orchestrator - INFO - Processing directory: data/sample_data
+2025-08-26 13:49:33,139 - data_ingestion.orchestrator - INFO - Processing source: data/sample_data/sample.csv
+2025-08-26 13:49:33,139 - data_ingestion.csv_extractor - INFO - Processing CSV: data/sample_data/sample.csv
+2025-08-26 13:49:33,139 - data_ingestion.csv_extractor - INFO - Successfully read CSV with encoding: utf-8
+2025-08-26 13:49:33,142 - data_ingestion.csv_extractor - INFO - Successfully processed CSV: data/sample_data/sample.csv -> 3 chunks
+2025-08-26 13:49:33,142 - data_ingestion.orchestrator - ERROR - Error processing data/sample_data/sample.csv: Object of type Int64DType is not JSON serializable
+2025-08-26 13:49:33,142 - data_ingestion.orchestrator - INFO - Processing source: data/sample_data/sample.db
+2025-08-26 13:49:33,142 - data_ingestion.sql_extractor - INFO - Processing SQL database: data/sample_data/sample.db
+2025-08-26 13:49:33,142 - data_ingestion.sql_extractor - INFO - Connected to sqlite database
+2025-08-26 13:49:33,143 - data_ingestion.sql_extractor - INFO - Successfully processed SQL database: data/sample_data/sample.db -> 4 chunks
+2025-08-26 13:49:33,143 - data_ingestion.orchestrator - INFO - Saved processed document to: data/processed/2a0e9485804e74ca_Database_datasample_datasampledb.json
+2025-08-26 13:49:33,143 - data_ingestion.orchestrator - INFO - Processed 1 documents from directory
+2025-08-26 13:49:33,143 - data_ingestion.orchestrator - INFO - Exported processing report to: data/processed/test_processing_report.json
+2025-08-26 13:49:47,052 - data_ingestion.orchestrator - INFO - Processing source: data/sample_data/sample.csv
+2025-08-26 13:49:47,052 - data_ingestion.csv_extractor - INFO - Processing CSV: data/sample_data/sample.csv
+2025-08-26 13:49:47,053 - data_ingestion.csv_extractor - INFO - Successfully read CSV with encoding: utf-8
+2025-08-26 13:49:47,057 - data_ingestion.csv_extractor - INFO - Successfully processed CSV: data/sample_data/sample.csv -> 3 chunks
+2025-08-26 13:49:47,057 - data_ingestion.orchestrator - INFO - Saved processed document to: data/processed/3029d7f254e4579f_samplecsv.json
+2025-08-26 13:49:47,057 - data_ingestion.orchestrator - INFO - Processing source: data/sample_data/sample.db
+2025-08-26 13:49:47,057 - data_ingestion.sql_extractor - INFO - Processing SQL database: data/sample_data/sample.db
+2025-08-26 13:49:47,057 - data_ingestion.sql_extractor - INFO - Connected to sqlite database
+2025-08-26 13:49:47,058 - data_ingestion.sql_extractor - INFO - Successfully processed SQL database: data/sample_data/sample.db -> 4 chunks
+2025-08-26 13:49:47,058 - data_ingestion.orchestrator - INFO - Saved processed document to: data/processed/bddd52e4c4f43ada_Database_datasample_datasampledb.json
+2025-08-26 13:49:47,058 - data_ingestion.orchestrator - INFO - Processing directory: data/sample_data
+2025-08-26 13:49:47,058 - data_ingestion.orchestrator - INFO - Processing source: data/sample_data/sample.csv
+2025-08-26 13:49:47,058 - data_ingestion.csv_extractor - INFO - Processing CSV: data/sample_data/sample.csv
+2025-08-26 13:49:47,059 - data_ingestion.csv_extractor - INFO - Successfully read CSV with encoding: utf-8
+2025-08-26 13:49:47,061 - data_ingestion.csv_extractor - INFO - Successfully processed CSV: data/sample_data/sample.csv -> 3 chunks
+2025-08-26 13:49:47,062 - data_ingestion.orchestrator - INFO - Saved processed document to: data/processed/8bdc16a378bcc796_samplecsv.json
+2025-08-26 13:49:47,062 - data_ingestion.orchestrator - INFO - Processing source: data/sample_data/sample.db
+2025-08-26 13:49:47,062 - data_ingestion.sql_extractor - INFO - Processing SQL database: data/sample_data/sample.db
+2025-08-26 13:49:47,062 - data_ingestion.sql_extractor - INFO - Connected to sqlite database
+2025-08-26 13:49:47,062 - data_ingestion.sql_extractor - INFO - Successfully processed SQL database: data/sample_data/sample.db -> 4 chunks
+2025-08-26 13:49:47,062 - data_ingestion.orchestrator - INFO - Saved processed document to: data/processed/c10ed9966d96e357_Database_datasample_datasampledb.json
+2025-08-26 13:49:47,062 - data_ingestion.orchestrator - INFO - Processed 2 documents from directory
+2025-08-26 13:49:47,062 - data_ingestion.orchestrator - INFO - Exported processing report to: data/processed/test_processing_report.json

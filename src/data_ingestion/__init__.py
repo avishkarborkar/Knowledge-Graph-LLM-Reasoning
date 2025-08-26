@@ -1,9 +1,23 @@
 """
-Data Ingestion Package
+Data Ingestion Module
 
-This package handles the extraction, transformation, and loading of data
-from various sources (PDF, CSV, SQL, DOCX) into a unified format.
+This module provides tools for extracting and processing data from various sources
+including PDFs, CSV files, and SQL databases.
 """
 
-__version__ = "1.0.0"
-__author__ = "Your Name"
+from .base_extractor import BaseExtractor, ProcessedDocument, DocumentMetadata, DocumentChunk
+from .pdf_extractor import PDFExtractor
+from .csv_extractor import CSVExtractor
+from .sql_extractor import SQLExtractor
+from .orchestrator import DataIngestionOrchestrator
+
+__all__ = [
+    'BaseExtractor',
+    'ProcessedDocument', 
+    'DocumentMetadata',
+    'DocumentChunk',
+    'PDFExtractor',
+    'CSVExtractor',
+    'SQLExtractor',
+    'DataIngestionOrchestrator'
+]

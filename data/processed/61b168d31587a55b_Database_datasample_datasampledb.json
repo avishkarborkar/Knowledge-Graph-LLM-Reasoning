@@ -1,0 +1,71 @@
+{
+  "id": "61b168d31587a55b",
+  "source": "data/sample_data/sample.db",
+  "title": "Database: data/sample_data/sample.db",
+  "author": null,
+  "created_date": "2025-08-26T13:49:33.138810",
+  "content": "=== DATABASE OVERVIEW ===\nTotal tables: 3\nTotal views: 1\n\n=== SCHEMA INFORMATION ===\nTable: employees\n  Rows: 10\n  Columns: 6\n    - id: INTEGER\n    - name: TEXT\n    - department: TEXT\n    - salary: REAL\n    - hire_date: DATE\n    - location: TEXT\n  SQL: CREATE TABLE employees (\n            id INTEGER PRIMARY KEY,\n            name TEXT NOT NULL,\n            department TEXT NOT NULL,\n            salary REAL NOT NULL,\n            hire_date DATE NOT NULL,\n            location TEXT NOT NULL\n        )\n\nTable: projects\n  Rows: 5\n  Columns: 7\n    - id: INTEGER\n    - name: TEXT\n    - description: TEXT\n    - start_date: DATE\n    - end_date: DATE\n    - budget: REAL\n    - status: TEXT\n  SQL: CREATE TABLE projects (\n            id INTEGER PRIMARY KEY,\n            name TEXT NOT NULL,\n            description TEXT,\n            start_date DATE NOT NULL,\n            end_date DATE,\n            budget REAL,\n            status TEXT DEFAULT 'active'\n        )\n\nTable: employee_projects\n  Rows: 14\n  Columns: 5\n    - employee_id: INTEGER\n    - project_id: INTEGER\n    - role: TEXT\n    - start_date: DATE\n    - end_date: DATE\n  SQL: CREATE TABLE employee_projects (\n            employee_id INTEGER,\n            project_id INTEGER,\n            role TEXT NOT NULL,\n            start_date DATE NOT NULL,\n            end_date DATE,\n            FOREIGN KEY (employee_id) REFERENCES employees (id),\n            FOREIGN KEY (project_id) REFERENCES projects (id),\n            PRIMARY KEY (employee_id, project_id)\n        )\n\n=== SAMPLE DATA ===\nTable: employees\nColumns: id, name, department, salary, hire_date, location\nSample rows:\n  1. 1 | John Smith | Engineering | 75000.0 | 2020-01-15 | New York\n  2. 2 | Sarah Johnson | Marketing | 65000.0 | 2019-03-22 | Los Angeles\n  3. 3 | Michael Brown | Sales | 70000.0 | 2021-06-10 | Chicago\n  4. 4 | Emily Davis | Engineering | 80000.0 | 2018-11-05 | San Francisco\n  5. 5 | David Wilson | Marketing | 60000.0 | 2022-02-14 | Boston\n  6. 6 | Lisa Anderson | Sales | 72000.0 | 2020-09-18 | Seattle\n  7. 7 | Robert Taylor | Engineering | 85000.0 | 2017-12-03 | Austin\n  8. 8 | Jennifer Martinez | Marketing | 68000.0 | 2021-04-25 | Denver\n  9. 9 | Christopher Lee | Sales | 75000.0 | 2019-08-12 | Miami\n  10. 10 | Amanda Garcia | Engineering | 90000.0 | 2016-05-30 | Portland\n\nTable: projects\nColumns: id, name, description, start_date, end_date, budget, status\nSample rows:\n  1. 1 | Website Redesign | Redesign company website with modern UI/UX | 2023-01-15 | 2023-06-30 | 50000.0 | completed\n  2. 2 | Mobile App Development | Develop iOS and Android mobile applications | 2023-03-01 | 2023-12-31 | 150000.0 | active\n  3. 3 | Marketing Campaign Q1 | Q1 marketing campaign for new product launch | 2023-01-01 | 2023-03-31 | 25000.0 | completed\n  4. 4 | Sales Training Program | Comprehensive sales training for new hires | 2023-02-01 | 2023-05-31 | 15000.0 | active\n  5. 5 | Data Migration | Migrate legacy data to new system | 2023-04-01 | 2023-08-31 | 75000.0 | active\n\nTable: employee_projects\nColumns: employee_id, project_id, role, start_date, end_date\nSample rows:\n  1. 1 | 1 | Lead Developer | 2023-01-15 | 2023-06-30\n  2. 4 | 1 | UI/UX Designer | 2023-01-15 | 2023-06-30\n  3. 7 | 1 | Backend Developer | 2023-01-15 | 2023-06-30\n  4. 1 | 2 | Mobile Developer | 2023-03-01 | 2023-12-31\n  5. 4 | 2 | UI/UX Designer | 2023-03-01 | 2023-12-31\n  6. 10 | 2 | Senior Developer | 2023-03-01 | 2023-12-31\n  7. 2 | 3 | Campaign Manager | 2023-01-01 | 2023-03-31\n  8. 5 | 3 | Content Creator | 2023-01-01 | 2023-03-31\n  9. 8 | 3 | Social Media Specialist | 2023-01-01 | 2023-03-31\n  10. 3 | 4 | Sales Trainer | 2023-02-01 | 2023-05-31\n",
+  "metadata": {
+    "title": "Database: data/sample_data/sample.db",
+    "author": null,
+    "created_date": "2025-08-26T13:49:33.138810",
+    "modified_date": "2025-08-26T13:49:33.138811",
+    "language": "en",
+    "file_size": 20480,
+    "page_count": null,
+    "source_type": "sql_database",
+    "tags": [
+      "sql",
+      "database",
+      "schema"
+    ]
+  },
+  "chunks": [
+    {
+      "chunk_id": "chunk_1",
+      "text": "=== DATABASE OVERVIEW ===\nTotal tables: 3\nTotal views: 1\n\n=== SCHEMA INFORMATION ===\nTable: employees\n  Rows: 10\n  Columns: 6\n    - id: INTEGER\n    - name: TEXT\n    - department: TEXT\n    - salary: REAL\n    - hire_date: DATE\n    - location: TEXT\n  SQL: CREATE TABLE employees (\n            id INTEGER PRIMARY KEY,\n            name TEXT NOT NULL,\n            department TEXT NOT NULL,\n            salary REAL NOT NULL,\n            hire_date DATE NOT NULL,\n            location TEXT NOT NULL\n        )\n\nTable: projects\n  Rows: 5\n  Columns: 7\n    - id: INTEGER\n    - name: TEXT\n    - description: TEXT\n    - start_date: DATE\n    - end_date: DATE\n    - budget: REAL\n    - status: TEXT\n  SQL: CREATE TABLE projects (\n            id INTEGER PRIMARY KEY,\n            name TEXT NOT NULL,\n            description TEXT,\n            start_date DATE NOT NULL,\n            end_date DATE,\n            budget REAL,\n            status TEXT DEFAULT 'active'\n        )\n\nTable: employee_projects\n  Rows: 14\n  Columns: 5",
+      "start_char": 0,
+      "end_char": 1000,
+      "metadata": null
+    },
+    {
+      "chunk_id": "chunk_2",
+      "text": "            status TEXT DEFAULT 'active'\n        )\n\nTable: employee_projects\n  Rows: 14\n  Columns: 5\n    - employee_id: INTEGER\n    - project_id: INTEGER\n    - role: TEXT\n    - start_date: DATE\n    - end_date: DATE\n  SQL: CREATE TABLE employee_projects (\n            employee_id INTEGER,\n            project_id INTEGER,\n            role TEXT NOT NULL,\n            start_date DATE NOT NULL,\n            end_date DATE,\n            FOREIGN KEY (employee_id) REFERENCES employees (id),\n            FOREIGN KEY (project_id) REFERENCES projects (id),\n            PRIMARY KEY (employee_id, project_id)\n        )\n\n=== SAMPLE DATA ===\nTable: employees\nColumns: id, name, department, salary, hire_date, location\nSample rows:\n  1. 1 | John Smith | Engineering | 75000.0 | 2020-01-15 | New York\n  2. 2 | Sarah Johnson | Marketing | 65000.0 | 2019-03-22 | Los Angeles\n  3. 3 | Michael Brown | Sales | 70000.0 | 2021-06-10 | Chicago\n  4. 4 | Emily Davis | Engineering | 80000.0 | 2018-11-05 | San Francisco\n  5. 5 ",
+      "start_char": 900,
+      "end_char": 1900,
+      "metadata": null
+    },
+    {
+      "chunk_id": "chunk_3",
+      "text": "21-06-10 | Chicago\n  4. 4 | Emily Davis | Engineering | 80000.0 | 2018-11-05 | San Francisco\n  5. 5 | David Wilson | Marketing | 60000.0 | 2022-02-14 | Boston\n  6. 6 | Lisa Anderson | Sales | 72000.0 | 2020-09-18 | Seattle\n  7. 7 | Robert Taylor | Engineering | 85000.0 | 2017-12-03 | Austin\n  8. 8 | Jennifer Martinez | Marketing | 68000.0 | 2021-04-25 | Denver\n  9. 9 | Christopher Lee | Sales | 75000.0 | 2019-08-12 | Miami\n  10. 10 | Amanda Garcia | Engineering | 90000.0 | 2016-05-30 | Portland\n\nTable: projects\nColumns: id, name, description, start_date, end_date, budget, status\nSample rows:\n  1. 1 | Website Redesign | Redesign company website with modern UI/UX | 2023-01-15 | 2023-06-30 | 50000.0 | completed\n  2. 2 | Mobile App Development | Develop iOS and Android mobile applications | 2023-03-01 | 2023-12-31 | 150000.0 | active\n  3. 3 | Marketing Campaign Q1 | Q1 marketing campaign for new product launch | 2023-01-01 | 2023-03-31 | 25000.0 | completed\n  4. 4 | Sales Training Program ",
+      "start_char": 1800,
+      "end_char": 2800,
+      "metadata": null
+    },
+    {
+      "chunk_id": "chunk_4",
+      "text": " new product launch | 2023-01-01 | 2023-03-31 | 25000.0 | completed\n  4. 4 | Sales Training Program | Comprehensive sales training for new hires | 2023-02-01 | 2023-05-31 | 15000.0 | active\n  5. 5 | Data Migration | Migrate legacy data to new system | 2023-04-01 | 2023-08-31 | 75000.0 | active\n\nTable: employee_projects\nColumns: employee_id, project_id, role, start_date, end_date\nSample rows:\n  1. 1 | 1 | Lead Developer | 2023-01-15 | 2023-06-30\n  2. 4 | 1 | UI/UX Designer | 2023-01-15 | 2023-06-30\n  3. 7 | 1 | Backend Developer | 2023-01-15 | 2023-06-30\n  4. 1 | 2 | Mobile Developer | 2023-03-01 | 2023-12-31\n  5. 4 | 2 | UI/UX Designer | 2023-03-01 | 2023-12-31\n  6. 10 | 2 | Senior Developer | 2023-03-01 | 2023-12-31\n  7. 2 | 3 | Campaign Manager | 2023-01-01 | 2023-03-31\n  8. 5 | 3 | Content Creator | 2023-01-01 | 2023-03-31\n  9. 8 | 3 | Social Media Specialist | 2023-01-01 | 2023-03-31\n  10. 3 | 4 | Sales Trainer | 2023-02-01 | 2023-05-31\n",
+      "start_char": 2700,
+      "end_char": 3655,
+      "metadata": null
+    }
+  ],
+  "processing_timestamp": "2025-08-26T13:49:33.138831",
+  "raw_metadata": {
+    "title": "Database: data/sample_data/sample.db",
+    "db_type": "sqlite",
+    "total_tables": 3,
+    "total_views": 1,
+    "table_names": [
+      "employees",
+      "projects",
+      "employee_projects"
+    ],
+    "view_names": [
+      "employee_summary"
+    ],
+    "created_date": "2025-08-26T13:49:33.138810",
+    "modified_date": "2025-08-26T13:49:33.138811",
+    "file_size": 20480
+  }
+}
