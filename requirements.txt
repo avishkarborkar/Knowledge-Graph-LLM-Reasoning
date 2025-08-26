@@ -1,0 +1,27 @@
+# Data Processing
+pandas>=2.0.0
+PyPDF2>=3.0.0
+pdfplumber>=0.9.0
+openpyxl>=3.1.0
+python-docx>=0.8.11
+
+# Database
+psycopg2-binary>=2.9.0
+sqlite3
+
+# Data Cleaning & Validation
+numpy>=1.24.0
+python-dateutil>=2.8.0
+
+# Utilities
+tqdm>=4.65.0
+click>=8.1.0
+python-dotenv>=1.0.0
+
+# For later phases (commented out for now)
+# sentence-transformers>=2.2.0
+# spacy>=3.6.0
+# neo4j>=5.0.0
+# fastapi>=0.100.0
+# uvicorn>=0.23.0
+# streamlit>=1.25.0
